@@ -124,7 +124,7 @@ Contributions, design refinements, and feature suggestions are welcome!
 ---
 <h2><a class="anchor" id="#layout"></a> Layout</h2>
 
-![Modern Editorial Blog & Magazine Website Template](images/monograph.png)
+[Modern Editorial Blog & Magazine Website Template](images/monograph.png)
 
 [Live Preview](https://activesocialmediablog-create.github.io/myportfolio/)
 
