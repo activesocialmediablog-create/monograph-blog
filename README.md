@@ -64,6 +64,7 @@ monograph-editorial-blog-template/
 └── LICENSE          # MIT License (add as needed)
 
 ```
+
 <h2><a class="anchor" id="customize"></a>How to Customize</h2>
 -- <h3>Add or Edit Articles:</h3> Each story object supports id, category, title, subtitle, excerpt, author, avatar, date, readTime, img, caption, paragraphs, pullQuote, subheading, and afterParagraph.
 
