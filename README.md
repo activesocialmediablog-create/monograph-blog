@@ -76,8 +76,6 @@ monograph-editorial-blog-template/
 
 -- <h3>Add or Edit Articles:</h3> Open monograph.html and modify the stories array inside the <script> tag. Each story object supports id, category, title, subtitle, excerpt, author, avatar, date, readTime, img, caption, paragraphs, pullQuote, subheading, and afterParagraph.
 --<h3>Change Colors:<h3>Update the CSS custom properties inside :root { ... } at the top of the <style> block to rebrand the entire site in seconds.
---<h3>Update SEO Metadata:</h3>>Replace https://www.monograph.press/ and the Organization / Periodical JSON-LD details in <head> with your own domain and publication info.
-
 
 --
 
