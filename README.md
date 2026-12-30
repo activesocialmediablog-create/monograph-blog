@@ -49,10 +49,6 @@ and full technical SEO out of the box—with zero frameworks or build tools requ
 <h2><a class="anchor" id="designsystem"></a>Design System & Typography</h2>
 
 <h3>Color Palette (Editorial Ink, Forest Green & Terracotta)</h3>
-
-- Multiple CSV files located in `/data/` folder (sales, vendors, inventory)
-- Summary table created from ingested data and used for analysis
-
  
 ---
 
