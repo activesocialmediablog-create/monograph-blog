@@ -120,7 +120,7 @@ Contributions, design refinements, and feature suggestions are welcome!
 
 ![Modern Editorial Blog & Magazine Website Template](images/monograph.png)
 
-[Live Preview](https://activesocialmediablog-create.github.io/myportfolio/)
+[Live Preview](https://activesocialmediablog-create.github.io/monograph-blog/)
 
 
 
