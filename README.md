@@ -71,7 +71,6 @@ monograph-editorial-blog-template/
 <h2><a class="anchor" id="customize"></a>How to Customize</h2>
 
 -- <h3>Add or Edit Articles:</h3> Open monograph.html and modify the stories array inside the <script> tag. Each story object supports id, category, title, subtitle, excerpt, author, avatar, date, readTime, img, caption, paragraphs, pullQuote, subheading, and afterParagraph.
---<h3>Change Colors:<h3>Update the CSS custom properties inside :root { ... } at the top of the <style> block to rebrand the entire site in seconds.
 
 --
 
@@ -118,7 +117,7 @@ Contributions, design refinements, and feature suggestions are welcome!
 ---
 <h2><a class="anchor" id="#layout"></a> Layout</h2>
 
-[Modern Editorial Blog & Magazine Website Template](images/monograph.png)
+![Modern Editorial Blog & Magazine Website Template](images/monograph.png)
 
 [Live Preview](https://activesocialmediablog-create.github.io/myportfolio/)
 
