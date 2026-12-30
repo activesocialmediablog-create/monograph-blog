@@ -55,9 +55,7 @@ and full technical SEO out of the box—with zero frameworks or build tools requ
 --<h3> UI / Navigation / Meta:</h3> Inter (Clean Sans-Serif)
 
  
---
-<h2><a class="anchor" id="project-structure"></a>Project Structure</h2>
-
+ <h2><a class="anchor" id="project-structure"></a>Project Structure</h2>
 
 ```
 monograph-editorial-blog-template/
