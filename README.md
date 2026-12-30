@@ -58,6 +58,7 @@ and full technical SEO out of the box—with zero frameworks or build tools requ
  <h2><a class="anchor" id="project-structure"></a>Project Structure</h2>
 
 
+```
 
 monograph-editorial-blog-template/
 ├── monograph.html   # Complete single-file HTML5, CSS3 & Vanilla JS template
@@ -65,6 +66,7 @@ monograph-editorial-blog-template/
 └── LICENSE          # MIT License (add as needed)
 
 
+```
 
 
 
