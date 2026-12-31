@@ -4,7 +4,7 @@
 Monograph. is a modern, minimalist, single-file HTML5, CSS3, and Vanilla JavaScript blog and magazine website template. 
 Designed for independent publishers, architectural journals, cultural critics, and longform writers, it delivers print-inspired typography, 
 intuitive navigation, live search, category filtering, an interactive article reader modal with bookmarking, 
-and full technical SEO out of the box—with zero frameworks or build tools required._
+and full technical SEO out of the box—with zero frameworks or build tools required.
 
 ## 📌 Table of Contents
 - <a href="#features">Live Features & Highlights</a> 
@@ -72,7 +72,7 @@ cd monograph-editorial-blog-template
 Double-click monograph.html (or rename it to index.html for GitHub Pages / Netlify / Vercel deployment).
 
 <h2><a class="anchor" id="quickstart"></a>Deploying to GitHub Pages</h2>
-<h3></h3>Deploying to GitHub Pages</h3>
+<h3>Deploying to GitHub Pages</h3>
 
 Rename monograph.html to index.html.
 
