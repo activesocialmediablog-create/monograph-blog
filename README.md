@@ -60,7 +60,7 @@ and full technical SEO out of the box—with zero frameworks or build tools requ
 <h2><a class="anchor" id="quickstart"></a>Quick Start & Installation</h2>
 No npm install, bundler, or server is required.
 
-<h3>Clone the repository:</h3>h3>
+<h3>Clone the repository:</h3>
 git clone https://github.com/your-username/monograph-editorial-blog-template.git
 
 <h3>Navigate into the folder:</h3>
@@ -99,7 +99,8 @@ monograph-editorial-blog-template/
 
 
 <h2><a class="anchor" id="customize"></a>How to Customize</h2>
--- <h3>Add or Edit Articles:</h3> Each story object supports id, category, title, subtitle, excerpt, author, avatar, date, readTime, img, caption, paragraphs, pullQuote, subheading, and afterParagraph.
+-- <h3>Add or Edit Articles:</h3> 
+Each story object supports id, category, title, subtitle, excerpt, author, avatar, date, readTime, img, caption, paragraphs, pullQuote, subheading, and afterParagraph.
 
 --
 
@@ -157,6 +158,7 @@ Contributions, design refinements, and feature suggestions are welcome!
 <h2><a class="anchor" id="#author--contact"></a>Author & Contact</h2>
 
 🔗 [My GitHub](https://github.com/repos?q=owner%3A%40me)
+
 🔗 [YouTube ](https://www.youtube.com/)
 
 
