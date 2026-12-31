@@ -5,10 +5,9 @@ Monograph. is a modern, minimalist, single-file HTML5, CSS3, and Vanilla JavaScr
 Designed for independent publishers, architectural journals, cultural critics, and longform writers, it delivers print-inspired typography, 
 intuitive navigation, live search, category filtering, an interactive article reader modal with bookmarking, 
 and full technical SEO out of the box—with zero frameworks or build tools required._
----
+
 ## 📌 Table of Contents
 - <a href="#features">Live Features & Highlights</a> 
- 
 - <a href="#designsystem">Design System & Typography</a>
 - <a href="#seosuite">SEO & Accessibility Suite</a>
 - <a href="#quickstart">Quick Start & Installation</a>
@@ -37,9 +36,12 @@ and full technical SEO out of the box—with zero frameworks or build tools requ
 - <h3>Sticky Glassmorphic Header & Scrollspy </h3> — Smooth active-link highlighting as readers scroll through sections, plus a slide-down mobile navigation drawer.
 - <h3>Reading Progress Bar </h3> — Razor-thin top scroll indicator styled with the editorial forest-green-to-terracotta gradient.
 - <h3>Smart Floating Scroll Button  </h3> — Dynamically scrolls to the next section and rotates 180° at the footer to return smoothly to the top.
-- <h3>Issue Spotlight & Animated Counters </h3> — Quarterly anthology showcase with IntersectionObserver-triggered stat counters.
-- <h3>Reader Voices Carousel </h3> — Pure JavaScript testimonial slider with auto-advance, hover pause, previous/next controls, and dot pagination.
-- <h3>Newsletter & Membership Flows </h3> — Both an inline Sunday Dispatch subscription band and a centered Subscribe Modal with topic preference checkboxes and validation.
+- <h3>Issue Spotlight & Animated Counters </h3> 
+— Quarterly anthology showcase with IntersectionObserver-triggered stat counters.
+- <h3>Reader Voices Carousel </h3> 
+— Pure JavaScript testimonial slider with auto-advance, hover pause, previous/next controls, and dot pagination.
+- <h3>Newsletter & Membership Flows </h3> 
+— Both an inline Sunday Dispatch subscription band and a centered Subscribe Modal with topic preference checkboxes and validation.
 
 ---
 <h2><a class="anchor" id="designsystem"></a>Design System & Typography</h2>
@@ -54,6 +56,32 @@ and full technical SEO out of the box—with zero frameworks or build tools requ
 --<h3>Longform Prose / Quotes:</h3> Newsreader (Optical Editorial Serif)
 --<h3> UI / Navigation / Meta:</h3> Inter (Clean Sans-Serif)
 
+
+<h2><a class="anchor" id="quickstart"></a>Quick Start & Installation</h2>
+No npm install, bundler, or server is required.
+
+<h3>Clone the repository:</h3>h3>
+git clone https://github.com/your-username/monograph-editorial-blog-template.git
+
+<h3>Navigate into the folder:</h3>
+
+cd monograph-editorial-blog-template
+
+
+<h3>Open in your browser:</h3>
+Double-click monograph.html (or rename it to index.html for GitHub Pages / Netlify / Vercel deployment).
+
+<h2><a class="anchor" id="quickstart"></a>Deploying to GitHub Pages</h2>
+<h3></h3>Deploying to GitHub Pages</h3>
+
+Rename monograph.html to index.html.
+
+<h3>Push your repository to GitHub.</h3>
+
+Go to Settings → Pages → Build and deployment → Branch: main / / (root) → Save.
+
+
+<a href="#quickstart">Quick Start & Installation</a>
  
  <h2><a class="anchor" id="project-structure"></a>Project Structure</h2>
 
