@@ -1,6 +1,5 @@
 
 # 🧾 Monograph. — Modern Editorial Blog & Magazine Website Template.
---
 
 Monograph. is a modern, minimalist, single-file HTML5, CSS3, and Vanilla JavaScript blog and magazine website template. 
 Designed for independent publishers, architectural journals, cultural critics, and longform writers, it delivers print-inspired typography, 
@@ -129,7 +128,7 @@ Contributions, design refinements, and feature suggestions are welcome!
 --
 <h2><a class="anchor" id="#author--contact"></a>Author & Contact</h2>
 
-[My GitHub](https://github.com/repos?q=owner%3A%40me)
-[YouTube ](https://www.youtube.com/)
+🔗 [My GitHub](https://github.com/repos?q=owner%3A%40me)
+🔗 [YouTube ](https://www.youtube.com/)
 
 
